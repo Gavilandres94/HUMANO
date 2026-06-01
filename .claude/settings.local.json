@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\GAVILAN\\\\IdeaProjects\\\\Humano\\\\Humano\\\\src\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(ConvertTo-Csv -NoTypeInformation)",
+      "Bash(Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\" | Where-Object {$_.Name -match \"java|jdk|jre|temurin|adoptium|corretto\"} ; Get-ChildItem \"C:\\\\Program Files \\(x86\\)\" | Where-Object {$_.Name -match \"java|jdk|jre\"})",
+      "PowerShell(where.exe java 2>&1; where.exe javac 2>&1; $env:JAVA_HOME])",
+      "PowerShell($env:JAVA_HOME = \"C:\\\\Users\\\\GAVILAN\\\\.jdks\\\\temurin-17.0.18\"; $env:PATH = \"$env:JAVA_HOME\\\\bin;$env:PATH\"; cd \"C:\\\\Users\\\\GAVILAN\\\\IdeaProjects\\\\Humano\\\\Humano\"; .\\\\gradlew.bat test 2>&1)",
+      "PowerShell(Start-Process msiexec.exe -ArgumentList \"/i `\"$env:TEMP\\\\gh_installer.msi`\" /quiet /norestart\" -Wait -PassThru | Select-Object ExitCode)",
+      "PowerShell(gh *)",
+      "PowerShell(Expand-Archive *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(& \"C:\\\\Users\\\\GAVILAN\\\\gh-cli\\\\bin\\\\gh.exe\" auth status)",
+      "PowerShell(& \"C:\\\\Users\\\\GAVILAN\\\\gh-cli\\\\bin\\\\gh.exe\" repo create HUMANO --public --description \"Proyecto Humano\" --confirm 2>&1)"
+    ]
+  }
+}

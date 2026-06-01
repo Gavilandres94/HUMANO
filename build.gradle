@@ -1,0 +1,25 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'net.serenity-bdd:serenity-core:4.1.4'
+    implementation 'net.serenity-bdd:serenity-cucumber:4.1.4'
+    implementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.1.4'
+    implementation 'io.cucumber:cucumber-java:7.15.0'
+    implementation 'io.cucumber:cucumber-junit:7.15.0'
+    implementation 'junit:junit:4.13.2'
+    implementation 'org.apache.poi:poi-ooxml:5.2.5'
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+test {
+    systemProperty 'cucumber.filter.tags', System.getProperty('cucumber.filter.tags', '')
+}
