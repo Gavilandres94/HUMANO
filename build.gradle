@@ -22,4 +22,5 @@ tasks.withType(JavaCompile) {
 
 test {
     systemProperty 'cucumber.filter.tags', System.getProperty('cucumber.filter.tags', '')
+    testLogging { showStandardStreams = true }
 }

@@ -24,7 +24,7 @@ public class DatosBasicosStepDefinitions {
     }
 
     @Then("deberia visualizar un mensaje de creacion exitosa")
-    public void deberiaVisualizarUnMensajeDeCreacionExitosa() {
+    public void deberiaVisualizarUnMensajeDeCreacionExitosa() throws InterruptedException {
         WebDriver driver = HumanoStepDefinitions.getDriver();
         new DatosBasicosTask(driver).validarMensajeCreacionExitosa();
     }

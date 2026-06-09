@@ -6,14 +6,14 @@ Característica: Creacion de usuario en Datos Basicos
     Cuando ingresa sus credenciales "BetaSQL" "Diego.Gavilan" "humano"
     Y el usuario ingresa a datos basicos
     Y crea un nuevo usuario con todos los campos:
-      | codigo                       | 900001                                |
+      | codigo                       | 1234567898                            |
       | primer_nombre                | QA                                     |
       | segundo_nombre               | Automatizado                           |
       | primer_apellido              | Pruebas                                |
       | segundo_apellido             | Humano                                 |
       | estado                       | Activo                                 |
-      | tipo_documento               | Cedula de Ciudadania                   |
-      | numero_documento             | 1099000001                             |
+      | tipo_documento               | C.C.                                   |
+      | numero_documento             | 1234567898                             |
       | lugar_expedicion_codigo      | 11001                                  |
       | lugar_expedicion_nombre      | BOGOTA                                 |
       | fecha_expedicion             | 01/01/2020                             |
@@ -26,13 +26,13 @@ Característica: Creacion de usuario en Datos Basicos
       | tipo_via                     | Calle                                  |
       | numero_via                   | 10                                     |
       | literal_via                  | A                                      |
-      | prefijo                      | No                                     |
+      | prefijo                      |                                        |
       | literal_prefijo              | B                                      |
       | orientacion_via              | Sur                                    |
       | numero_via_secundaria        | 20                                     |
       | literal_via_secundaria       | C                                      |
       | orientacion_via_secundaria   | Este                                   |
-      | sufijo                       | Bis                                    |
+      | sufijo                       | BIS                                    |
       | placa                        | 30                                     |
       | complemento                  | Apto 101                               |
       | lugar_residencia_codigo      | 11001                                  |
@@ -40,8 +40,8 @@ Característica: Creacion de usuario en Datos Basicos
       | nacionalidad_codigo          | COL                                    |
       | nacionalidad_nombre          | COLOMBIANA                             |
       | sexo                         | Femenino                               |
-      | genero                       | Femenino                               |
-      | estado_civil                 | Soltero                                |
+      | genero                       | N/A                                    |
+      | estado_civil                 | Soltero/a                              |
       | grupo_sanguineo              | O+                                     |
       | etnia_codigo                 | 01                                     |
       | etnia_nombre                 | Ninguna                                |
@@ -49,8 +49,8 @@ Característica: Creacion de usuario en Datos Basicos
       | profesion_nombre             | Ingeniera de Sistemas                  |
       | nivel_educacion              | Profesional                             |
       | acceso_grupo                 | General                                |
-      | correo_principal             | qa.automation+01@correo.com            |
-      | correo_personal              | qa.automation.personal@correo.com      |
+      | correo_principal             | diego.gavilan@soportelogico.com.co     |
+      | correo_personal              | diego.gavilan@soportelogico.com.co     |
       | actividad_economica_codigo   | 6201                                   |
       | actividad_economica_nombre   | Desarrollo de sistemas informaticos    |
       | tipo_discapacidad            | (ninguno)                              |
